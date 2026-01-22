@@ -1,0 +1,1 @@
+-wto "57488de775584b92ade78816a5e1b7a7" --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "test_env_func_impl" "xil_defaultlib.test_env" -log "elaborate.log" 

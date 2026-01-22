@@ -1,0 +1,12 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  "../../../../Downloads/mips16/SSD.vhd"
+vhdl xil_defaultlib  "../../../../Downloads/mips16/MainControl.vhd"
+vhdl xil_defaultlib  "../../../../Downloads/mips16/ExecutionUnit.vhd"
+vhdl xil_defaultlib  "../../../../Downloads/mips16/IFetch.vhd"
+vhdl xil_defaultlib  "../../../../Downloads/mips16/MPG.vhd"
+vhdl xil_defaultlib  "../../../../Downloads/mips16/MEM.vhd"
+vhdl xil_defaultlib  "../../../../Downloads/mips16/IDecode.vhd"
+vhdl xil_defaultlib  "../../../../Downloads/mips16/lab7_4.vhd"
+
+# Do not sort compile order
+nosort

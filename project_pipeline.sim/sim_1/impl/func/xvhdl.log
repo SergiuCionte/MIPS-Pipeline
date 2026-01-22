@@ -1,0 +1,8 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/project_pipeline/project_pipeline.sim/sim_1/impl/func/test_env_func_impl.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity ExecutionUnit
+INFO: [VRFC 10-307] analyzing entity IDecode
+INFO: [VRFC 10-307] analyzing entity IFetch
+INFO: [VRFC 10-307] analyzing entity MEM
+INFO: [VRFC 10-307] analyzing entity MPG
+INFO: [VRFC 10-307] analyzing entity MPG_0
+INFO: [VRFC 10-307] analyzing entity test_env

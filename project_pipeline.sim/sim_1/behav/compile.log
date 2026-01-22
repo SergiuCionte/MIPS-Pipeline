@@ -1,0 +1,16 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/SSD.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity SSD
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/MainControl.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity MainControl
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/ExecutionUnit.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity ExecutionUnit
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/IFetch.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity IFetch
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/MPG.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity MPG
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/MEM.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity MEM
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/IDecode.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity IDecode
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sergi/Downloads/mips16/lab7_4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity test_env

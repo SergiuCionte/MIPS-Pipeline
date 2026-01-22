@@ -1,0 +1,41 @@
+Unable to capture context for thread 19060 in process 7420, can not generate back trace
+Unable to capture context for thread 33060 in process 7420, can not generate back trace
+Unable to capture context for thread 15016 in process 7420, can not generate back trace
+Unable to capture context for thread 24052 in process 7420, can not generate back trace
+Unable to capture context for thread 26368 in process 7420, can not generate back trace
+Exception at PC 0x00007FFBCB1FBB93
+Printing stacktrace...
+
+Unable to capture context for thread 15016 in process 7420, can not generate back trace
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+[0]  [0x00007FFBCB1FBB93]
+[1]  [0x00007FFBCB1FBB93]
+[2]  [0x00007FFBCB1FB4A1]
+[3]  [0x00007FFBCB1FB459]
+[4]  [0x00007FFBCB1E19FE]
+[5]  [0x00007FFBCB1E0ED1]
+[6]  [0x00007FFBCB1E0D76]
+[7]  [0x00007FFBCB1879F6]
+[8]  [0x00007FFBCB177AFB]
+[9]  [0x00007FFBCB29E90A]
+[10]  [0x00007FFBCB2B9F87]
+[11]  [0x00007FFBCB2BA05F]
+[12] (BaseThreadInitThunk+0x17) [0x00007FFCF896E8D7]
+[13] (RtlUserThreadStart+0x2c) [0x00007FFCF93AC53C]
+Done
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
+Exception at PC 0x00007FFCF65EA80A
